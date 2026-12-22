@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Generated Vite JS declarations (source is vite.config.ts)
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Runtime demo state
+frontend/server/data/runtime-state.json
+frontend/server/data/runtime-state.json.bak
+frontend/server/data/runtime-state.json.tmp
+
+# Credentials and local session data
+*.cookie
+*cookies*
+*.pem
+*.key
+.env
+.env.*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.swp

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { apiGet, apiPost } from './api'
 import { reportPortalProgress } from './portal'
+import WellbeingCloud from './WellbeingCloud'
 import './wellbeing-workspace.css'
 
 type MetricKey = 'rhythm' | 'recovery' | 'resource'
@@ -516,6 +517,8 @@ export default function WellbeingWorkspaceV2() {
 
       <main className="ww-main">
         <div className="ww-page-head"><div className="ww-page-copy"><span className="ww-kicker">员工关怀 / 匿名群体值班</span><h1>先看变化，<em>再决定怎么关怀。</em></h1><p>值班席只接收群体信号，支持动作需要人工确认后才会产生记录。</p><div className="ww-context-line"><span>值班日期 <b>2026.12.21 · 周一</b></span><span>数据窗口 <b>近 7 日</b></span><span className={`ww-live ${apiError ? 'is-error' : ''}`}><i />{apiLoading || groupLoading || reading ? 'API 同步中' : apiError ? 'API 失败 · 本地会话' : 'API 已连接'}</span><span className="ww-privacy"><MiniIcon name="lock" size={14} />匿名边界已开启</span></div></div><div className="ww-head-actions"><span className="ww-read-time">上次读取 <b>{lastRead}</b></span><button className="ww-primary-button" onClick={refreshSnapshot} disabled={reading}><MiniIcon name="refresh" size={15} />{reading ? '正在聚合…' : '刷新群体快照'}</button></div></div>
+
+        <WellbeingCloud group={activeGroup} signal={activeSignal} handled={currentHandled} resourceCount={activeResourceTouched.length} />
 
         <section className="ww-overview-strip" aria-label="群体概览">
           <div className="ww-overview-intro"><span>今日值班</span><strong>聚合概览</strong><small>不进入个人档案</small></div>

@@ -11,6 +11,7 @@ import './portal-v5.css'
 import './layout-v6.css'
 import './finishing-v7.css'
 import './final-v8.css'
+import './wellbeing-cloud.css'
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

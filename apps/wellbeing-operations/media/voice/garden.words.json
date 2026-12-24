@@ -1,0 +1,129 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "8d39b5f9a5381797bfc79df38bdfd43555e887ab2485289cfdd105ace8fbf007",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "e3637a607a86e13936c35489a9d4b34ba1f805bc05ea1a09bd3f91551fab6f6b",
+  "words": [
+    {
+      "word": "心",
+      "startTime": 0.325,
+      "endTime": 0.575
+    },
+    {
+      "word": "情",
+      "startTime": 0.575,
+      "endTime": 0.695
+    },
+    {
+      "word": "花",
+      "startTime": 0.695,
+      "endTime": 0.985
+    },
+    {
+      "word": "园",
+      "startTime": 0.985,
+      "endTime": 1.265
+    },
+    {
+      "word": "记",
+      "startTime": 1.335,
+      "endTime": 1.485
+    },
+    {
+      "word": "录",
+      "startTime": 1.485,
+      "endTime": 1.655
+    },
+    {
+      "word": "今",
+      "startTime": 1.655,
+      "endTime": 1.935
+    },
+    {
+      "word": "天",
+      "startTime": 1.935,
+      "endTime": 2.105
+    },
+    {
+      "word": "的",
+      "startTime": 2.105,
+      "endTime": 2.215
+    },
+    {
+      "word": "信",
+      "startTime": 2.215,
+      "endTime": 2.405
+    },
+    {
+      "word": "号，",
+      "startTime": 2.405,
+      "endTime": 2.735
+    },
+    {
+      "word": "把",
+      "startTime": 3.265,
+      "endTime": 3.405
+    },
+    {
+      "word": "情",
+      "startTime": 3.405,
+      "endTime": 3.675
+    },
+    {
+      "word": "绪",
+      "startTime": 3.675,
+      "endTime": 4.085
+    },
+    {
+      "word": "种",
+      "startTime": 4.215,
+      "endTime": 4.415
+    },
+    {
+      "word": "成",
+      "startTime": 4.415,
+      "endTime": 4.625
+    },
+    {
+      "word": "可",
+      "startTime": 4.625,
+      "endTime": 4.825
+    },
+    {
+      "word": "以",
+      "startTime": 4.825,
+      "endTime": 4.955
+    },
+    {
+      "word": "被",
+      "startTime": 4.955,
+      "endTime": 5.135
+    },
+    {
+      "word": "看",
+      "startTime": 5.135,
+      "endTime": 5.405
+    },
+    {
+      "word": "见",
+      "startTime": 5.405,
+      "endTime": 5.505
+    },
+    {
+      "word": "的",
+      "startTime": 5.505,
+      "endTime": 5.625
+    },
+    {
+      "word": "样",
+      "startTime": 5.625,
+      "endTime": 5.825
+    },
+    {
+      "word": "子。",
+      "startTime": 5.825,
+      "endTime": 5.995
+    }
+  ]
+}

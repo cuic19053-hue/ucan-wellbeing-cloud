@@ -1,0 +1,94 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "1ffd06c8dc9abdd7158c1945bf751002c7ef6bcd608f943122c9dddfc079e01f",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "58af4d376f4556cca41fdc107c9913c666be3abbdc53d9b075332b1b8c929d05",
+  "words": [
+    {
+      "word": "心",
+      "startTime": 0.435,
+      "endTime": 0.675
+    },
+    {
+      "word": "安",
+      "startTime": 0.805,
+      "endTime": 0.835
+    },
+    {
+      "word": "护",
+      "startTime": 0.835,
+      "endTime": 1.055
+    },
+    {
+      "word": "航，",
+      "startTime": 1.055,
+      "endTime": 1.405
+    },
+    {
+      "word": "是",
+      "startTime": 1.785,
+      "endTime": 2.025
+    },
+    {
+      "word": "联",
+      "startTime": 2.025,
+      "endTime": 2.215
+    },
+    {
+      "word": "通",
+      "startTime": 2.215,
+      "endTime": 2.485
+    },
+    {
+      "word": "员",
+      "startTime": 2.485,
+      "endTime": 2.695
+    },
+    {
+      "word": "工",
+      "startTime": 2.695,
+      "endTime": 2.955
+    },
+    {
+      "word": "自",
+      "startTime": 2.955,
+      "endTime": 3.115
+    },
+    {
+      "word": "己",
+      "startTime": 3.115,
+      "endTime": 3.285
+    },
+    {
+      "word": "的",
+      "startTime": 3.285,
+      "endTime": 3.625
+    },
+    {
+      "word": "心",
+      "startTime": 3.655,
+      "endTime": 3.925
+    },
+    {
+      "word": "理",
+      "startTime": 3.925,
+      "endTime": 4.085
+    },
+    {
+      "word": "关",
+      "startTime": 4.085,
+      "endTime": 4.305
+    },
+    {
+      "word": "爱",
+      "startTime": 4.305,
+      "endTime": 4.385
+    },
+    {
+      "word": "台。",
+      "startTime": 4.385,
+      "endTime": 4.745
+    }
+  ]
+}

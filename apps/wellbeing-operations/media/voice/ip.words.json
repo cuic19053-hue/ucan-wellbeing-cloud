@@ -1,0 +1,89 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "de5ace94b539c9816661268ed4cc46d4c845f63cee0791b5f47031bc2368eb76",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "1beeb2bdd075a5f6cfd5cf8737ec18adcc7b7c5cb61e5ef247fccca21d17e313",
+  "words": [
+    {
+      "word": "联",
+      "startTime": 0.585,
+      "endTime": 0.765
+    },
+    {
+      "word": "小",
+      "startTime": 0.765,
+      "endTime": 0.965
+    },
+    {
+      "word": "暖，",
+      "startTime": 0.965,
+      "endTime": 1.275
+    },
+    {
+      "word": "会",
+      "startTime": 1.635,
+      "endTime": 1.775
+    },
+    {
+      "word": "看",
+      "startTime": 1.775,
+      "endTime": 2.015
+    },
+    {
+      "word": "着",
+      "startTime": 2.015,
+      "endTime": 2.145
+    },
+    {
+      "word": "你",
+      "startTime": 2.145,
+      "endTime": 2.275
+    },
+    {
+      "word": "的",
+      "startTime": 2.275,
+      "endTime": 2.445
+    },
+    {
+      "word": "眼",
+      "startTime": 2.445,
+      "endTime": 2.635
+    },
+    {
+      "word": "睛，",
+      "startTime": 2.635,
+      "endTime": 2.975
+    },
+    {
+      "word": "听",
+      "startTime": 3.425,
+      "endTime": 3.555
+    },
+    {
+      "word": "你",
+      "startTime": 3.555,
+      "endTime": 3.715
+    },
+    {
+      "word": "把",
+      "startTime": 3.715,
+      "endTime": 3.875
+    },
+    {
+      "word": "话",
+      "startTime": 3.875,
+      "endTime": 4.075
+    },
+    {
+      "word": "说",
+      "startTime": 4.075,
+      "endTime": 4.295
+    },
+    {
+      "word": "完。",
+      "startTime": 4.295,
+      "endTime": 4.535
+    }
+  ]
+}

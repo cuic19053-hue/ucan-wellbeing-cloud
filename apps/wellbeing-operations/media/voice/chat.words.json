@@ -1,0 +1,99 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "0cc32070e32a93d0d9c57e5dc68c64aa41a3e9138e22a3cff43605cc3eca4ba2",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "2a4473a22d7fbb88b5aa63eb3ad068d9fbda7d195d12984377f5538481e30748",
+  "words": [
+    {
+      "word": "有",
+      "startTime": 0.485,
+      "endTime": 0.615
+    },
+    {
+      "word": "委",
+      "startTime": 0.615,
+      "endTime": 0.795
+    },
+    {
+      "word": "屈，",
+      "startTime": 0.795,
+      "endTime": 1.205
+    },
+    {
+      "word": "先",
+      "startTime": 1.735,
+      "endTime": 1.915
+    },
+    {
+      "word": "说",
+      "startTime": 1.915,
+      "endTime": 2.095
+    },
+    {
+      "word": "给",
+      "startTime": 2.095,
+      "endTime": 2.205
+    },
+    {
+      "word": "我",
+      "startTime": 2.205,
+      "endTime": 2.335
+    },
+    {
+      "word": "听。",
+      "startTime": 2.335,
+      "endTime": 2.655
+    },
+    {
+      "word": "有",
+      "startTime": 3.4050417,
+      "endTime": 3.5650418
+    },
+    {
+      "word": "压",
+      "startTime": 3.5650418,
+      "endTime": 3.7350416
+    },
+    {
+      "word": "力，",
+      "startTime": 3.7350416,
+      "endTime": 4.035042
+    },
+    {
+      "word": "我",
+      "startTime": 4.5450416,
+      "endTime": 4.6050415
+    },
+    {
+      "word": "们",
+      "startTime": 4.6050415,
+      "endTime": 4.745042
+    },
+    {
+      "word": "慢",
+      "startTime": 4.745042,
+      "endTime": 4.9350414
+    },
+    {
+      "word": "慢",
+      "startTime": 4.9350414,
+      "endTime": 5.1150417
+    },
+    {
+      "word": "拆",
+      "startTime": 5.1150417,
+      "endTime": 5.3650417
+    },
+    {
+      "word": "开",
+      "startTime": 5.3650417,
+      "endTime": 5.4250417
+    },
+    {
+      "word": "看。",
+      "startTime": 5.4250417,
+      "endTime": 5.4850416
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "83097cec4182594175cdf0b7c9d0b27147402aecde665040f8b17d7719402985",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "9144f9c437cd211ee3202ea3c3b89c8c4083413739ec475ed8c077174ae85fad",
+  "words": [
+    {
+      "word": "一",
+      "startTime": 0.575,
+      "endTime": 0.685
+    },
+    {
+      "word": "分",
+      "startTime": 0.685,
+      "endTime": 0.875
+    },
+    {
+      "word": "钟",
+      "startTime": 0.875,
+      "endTime": 1.005
+    },
+    {
+      "word": "呼",
+      "startTime": 1.005,
+      "endTime": 1.225
+    },
+    {
+      "word": "吸",
+      "startTime": 1.225,
+      "endTime": 1.605
+    },
+    {
+      "word": "和",
+      "startTime": 1.715,
+      "endTime": 2.005
+    },
+    {
+      "word": "真",
+      "startTime": 2.005,
+      "endTime": 2.255
+    },
+    {
+      "word": "实",
+      "startTime": 2.255,
+      "endTime": 2.455
+    },
+    {
+      "word": "的",
+      "startTime": 2.455,
+      "endTime": 2.665
+    },
+    {
+      "word": "自",
+      "startTime": 2.665,
+      "endTime": 2.885
+    },
+    {
+      "word": "然",
+      "startTime": 2.885,
+      "endTime": 3.055
+    },
+    {
+      "word": "声，",
+      "startTime": 3.055,
+      "endTime": 3.395
+    },
+    {
+      "word": "让",
+      "startTime": 3.745,
+      "endTime": 3.965
+    },
+    {
+      "word": "紧",
+      "startTime": 3.965,
+      "endTime": 4.295
+    },
+    {
+      "word": "绷",
+      "startTime": 4.295,
+      "endTime": 4.445
+    },
+    {
+      "word": "的",
+      "startTime": 4.445,
+      "endTime": 4.575
+    },
+    {
+      "word": "人",
+      "startTime": 4.575,
+      "endTime": 4.845
+    },
+    {
+      "word": "先",
+      "startTime": 4.965,
+      "endTime": 5.235
+    },
+    {
+      "word": "落",
+      "startTime": 5.235,
+      "endTime": 5.475
+    },
+    {
+      "word": "地。",
+      "startTime": 5.475,
+      "endTime": 5.645
+    }
+  ]
+}

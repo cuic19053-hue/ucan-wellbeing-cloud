@@ -1,0 +1,44 @@
+{
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "联通连接了千家万户，也应该有人，关心那些让连接发生的人。",
+      "audio": "intro.wav"
+    },
+    {
+      "id": "product",
+      "narration": "心安护航，是联通员工自己的心理关爱台。",
+      "audio": "product.wav"
+    },
+    {
+      "id": "ip",
+      "narration": "联小暖，会看着你的眼睛，听你把话说完。",
+      "audio": "ip.wav"
+    },
+    {
+      "id": "chat",
+      "narration": "有委屈，先说给我听。有压力，我们慢慢拆开看。",
+      "audio": "chat.wav"
+    },
+    {
+      "id": "garden",
+      "narration": "心情花园记录今天的信号，把情绪种成可以被看见的样子。",
+      "audio": "garden.wav"
+    },
+    {
+      "id": "relax",
+      "narration": "一分钟呼吸和真实的自然声，让紧绷的人先落地。",
+      "audio": "relax.wav"
+    },
+    {
+      "id": "workbench",
+      "narration": "关怀工作台只看匿名的聚合信号。任何帮助，都要员工确认后才发生。",
+      "audio": "workbench.wav"
+    },
+    {
+      "id": "closing",
+      "narration": "心安护航，让连接千家万户的人，也被温柔看见。",
+      "audio": "closing.wav"
+    }
+  ]
+}

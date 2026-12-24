@@ -1,0 +1,149 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "fdf81e6f147e4ebf9223975904fa39fc1cbfd10bea98135cfce3e8939040458a",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "9a55bd503fecd35d329eef1421fd162af5c1eeba865b1b953a54ca280d0026ab",
+  "words": [
+    {
+      "word": "关",
+      "startTime": 0.385,
+      "endTime": 0.575
+    },
+    {
+      "word": "怀",
+      "startTime": 0.575,
+      "endTime": 0.745
+    },
+    {
+      "word": "工",
+      "startTime": 0.745,
+      "endTime": 0.905
+    },
+    {
+      "word": "作",
+      "startTime": 0.905,
+      "endTime": 1.035
+    },
+    {
+      "word": "台",
+      "startTime": 1.035,
+      "endTime": 1.465
+    },
+    {
+      "word": "只",
+      "startTime": 1.605,
+      "endTime": 1.825
+    },
+    {
+      "word": "看",
+      "startTime": 1.825,
+      "endTime": 2.125
+    },
+    {
+      "word": "匿",
+      "startTime": 2.125,
+      "endTime": 2.385
+    },
+    {
+      "word": "名",
+      "startTime": 2.385,
+      "endTime": 2.575
+    },
+    {
+      "word": "的",
+      "startTime": 2.575,
+      "endTime": 2.885
+    },
+    {
+      "word": "聚",
+      "startTime": 2.965,
+      "endTime": 3.135
+    },
+    {
+      "word": "合",
+      "startTime": 3.135,
+      "endTime": 3.335
+    },
+    {
+      "word": "信",
+      "startTime": 3.335,
+      "endTime": 3.525
+    },
+    {
+      "word": "号。",
+      "startTime": 3.525,
+      "endTime": 3.815
+    },
+    {
+      "word": "任",
+      "startTime": 4.705042,
+      "endTime": 4.915042
+    },
+    {
+      "word": "何",
+      "startTime": 4.915042,
+      "endTime": 5.0650415
+    },
+    {
+      "word": "帮",
+      "startTime": 5.0650415,
+      "endTime": 5.2950416
+    },
+    {
+      "word": "助，",
+      "startTime": 5.2950416,
+      "endTime": 5.575042
+    },
+    {
+      "word": "都",
+      "startTime": 6.085042,
+      "endTime": 6.245042
+    },
+    {
+      "word": "要",
+      "startTime": 6.245042,
+      "endTime": 6.3850417
+    },
+    {
+      "word": "员",
+      "startTime": 6.3850417,
+      "endTime": 6.6050415
+    },
+    {
+      "word": "工",
+      "startTime": 6.6050415,
+      "endTime": 6.825042
+    },
+    {
+      "word": "确",
+      "startTime": 6.825042,
+      "endTime": 7.055042
+    },
+    {
+      "word": "认",
+      "startTime": 7.055042,
+      "endTime": 7.2250414
+    },
+    {
+      "word": "后",
+      "startTime": 7.2250414,
+      "endTime": 7.5250416
+    },
+    {
+      "word": "才",
+      "startTime": 7.575042,
+      "endTime": 7.665042
+    },
+    {
+      "word": "发",
+      "startTime": 7.665042,
+      "endTime": 7.7250414
+    },
+    {
+      "word": "生。",
+      "startTime": 7.7250414,
+      "endTime": 7.785042
+    }
+  ]
+}

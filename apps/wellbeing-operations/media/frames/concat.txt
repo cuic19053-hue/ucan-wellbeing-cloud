@@ -1,0 +1,8 @@
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/intro.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/product.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/ip.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/chat.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/garden.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/relax.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/workbench.mp4'
+file '/Users/mac/Documents/ChatGPT/ucan/apps/wellbeing-operations/media/frames/closing.mp4'

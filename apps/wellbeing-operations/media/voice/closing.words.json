@@ -1,0 +1,104 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "618fce9a00cc81b3c01d8e8e13903a4a7574abeb5ecfb20ce9e946014fa61138",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "0cb16c02c284b55fe7893f354323bf9b2d88a30c14e52626d375a84501d41b1a",
+  "words": [
+    {
+      "word": "心",
+      "startTime": 0.375,
+      "endTime": 0.675
+    },
+    {
+      "word": "安",
+      "startTime": 0.675,
+      "endTime": 0.895
+    },
+    {
+      "word": "护",
+      "startTime": 0.895,
+      "endTime": 1.115
+    },
+    {
+      "word": "航，",
+      "startTime": 1.115,
+      "endTime": 1.445
+    },
+    {
+      "word": "让",
+      "startTime": 2.025,
+      "endTime": 2.265
+    },
+    {
+      "word": "连",
+      "startTime": 2.265,
+      "endTime": 2.475
+    },
+    {
+      "word": "接",
+      "startTime": 2.475,
+      "endTime": 2.865
+    },
+    {
+      "word": "千",
+      "startTime": 2.925,
+      "endTime": 3.155
+    },
+    {
+      "word": "家",
+      "startTime": 3.155,
+      "endTime": 3.455
+    },
+    {
+      "word": "万",
+      "startTime": 3.455,
+      "endTime": 3.625
+    },
+    {
+      "word": "户",
+      "startTime": 3.625,
+      "endTime": 3.775
+    },
+    {
+      "word": "的",
+      "startTime": 3.775,
+      "endTime": 3.905
+    },
+    {
+      "word": "人，",
+      "startTime": 3.905,
+      "endTime": 4.245
+    },
+    {
+      "word": "也",
+      "startTime": 4.865,
+      "endTime": 5.045
+    },
+    {
+      "word": "被",
+      "startTime": 5.045,
+      "endTime": 5.445
+    },
+    {
+      "word": "温",
+      "startTime": 5.515,
+      "endTime": 5.655
+    },
+    {
+      "word": "柔",
+      "startTime": 5.655,
+      "endTime": 5.935
+    },
+    {
+      "word": "看",
+      "startTime": 5.935,
+      "endTime": 6.205
+    },
+    {
+      "word": "见。",
+      "startTime": 6.205,
+      "endTime": 6.355
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "adapter": "dsa-volcano-v1",
+  "terminal": true,
+  "textHash": "1502dc3f1637d6f7e73a1962356aa50de54f5070825aea5a1407bb19377699d4",
+  "configHash": "67dfae8c231d4fb4a94c5c2fd453f211a0b6ef2f0a512c4f82a8fd1569896ce9",
+  "rawHash": "a987a29ee7ab299c5c37e5206fa7874939b5e8e48e333fe884967e71cb170a53",
+  "words": [
+    {
+      "word": "联",
+      "startTime": 0.335,
+      "endTime": 0.535
+    },
+    {
+      "word": "通",
+      "startTime": 0.535,
+      "endTime": 0.875
+    },
+    {
+      "word": "连",
+      "startTime": 1.105,
+      "endTime": 1.335
+    },
+    {
+      "word": "接",
+      "startTime": 1.335,
+      "endTime": 1.485
+    },
+    {
+      "word": "了",
+      "startTime": 1.485,
+      "endTime": 1.715
+    },
+    {
+      "word": "千",
+      "startTime": 1.715,
+      "endTime": 1.995
+    },
+    {
+      "word": "家",
+      "startTime": 1.995,
+      "endTime": 2.255
+    },
+    {
+      "word": "万",
+      "startTime": 2.255,
+      "endTime": 2.405
+    },
+    {
+      "word": "户，",
+      "startTime": 2.405,
+      "endTime": 2.655
+    },
+    {
+      "word": "也",
+      "startTime": 3.165,
+      "endTime": 3.355
+    },
+    {
+      "word": "应",
+      "startTime": 3.355,
+      "endTime": 3.475
+    },
+    {
+      "word": "该",
+      "startTime": 3.475,
+      "endTime": 3.635
+    },
+    {
+      "word": "有",
+      "startTime": 3.635,
+      "endTime": 3.785
+    },
+    {
+      "word": "人，",
+      "startTime": 3.785,
+      "endTime": 4.085
+    },
+    {
+      "word": "关",
+      "startTime": 4.395,
+      "endTime": 4.555
+    },
+    {
+      "word": "心",
+      "startTime": 4.555,
+      "endTime": 4.735
+    },
+    {
+      "word": "那",
+      "startTime": 4.735,
+      "endTime": 4.865
+    },
+    {
+      "word": "些",
+      "startTime": 4.865,
+      "endTime": 5.095
+    },
+    {
+      "word": "让",
+      "startTime": 5.095,
+      "endTime": 5.265
+    },
+    {
+      "word": "连",
+      "startTime": 5.265,
+      "endTime": 5.455
+    },
+    {
+      "word": "接",
+      "startTime": 5.455,
+      "endTime": 5.625
+    },
+    {
+      "word": "发",
+      "startTime": 5.625,
+      "endTime": 5.825
+    },
+    {
+      "word": "生",
+      "startTime": 5.825,
+      "endTime": 6.025
+    },
+    {
+      "word": "的",
+      "startTime": 6.025,
+      "endTime": 6.135
+    },
+    {
+      "word": "人。",
+      "startTime": 6.135,
+      "endTime": 6.195
+    }
+  ]
+}

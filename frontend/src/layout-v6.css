@@ -1,0 +1,291 @@
+/* LAYOUT V6
+   A restrained Unicom operations shell. One header, one workflow rail,
+   then the page's own working surface. */
+:root {
+  --v6-ink: #163148;
+  --v6-muted: #6f8595;
+  --v6-faint: #9aabb6;
+  --v6-line: #d8e3e9;
+  --v6-canvas: #f3f7fa;
+  --v6-paper: #ffffff;
+  --v6-blue: #1477d4;
+  --v6-red: #e60012;
+  --v6-shadow: 0 10px 24px rgba(36, 76, 102, .055);
+}
+
+/* Keep the global shell quiet so the work area carries the hierarchy. */
+.app-shell {
+  min-height: 100vh;
+  color: var(--v6-ink);
+  background: var(--v6-canvas);
+}
+.app-shell::before { opacity: .16; }
+.studio-header {
+  position: relative;
+  z-index: 20;
+  height: 64px;
+  padding-inline: max(20px, calc((100vw - 1480px) / 2));
+  background: rgba(255, 255, 255, .98);
+  border-bottom: 1px solid var(--v6-line);
+  box-shadow: 0 1px 0 rgba(36, 76, 102, .03);
+}
+.studio-header::before { height: 2px; }
+.studio-header::after { height: 2px; }
+.wordmark { gap: 9px; }
+.wordmark-mark { width: 32px; height: 32px; border-radius: 9px 9px 9px 3px; }
+.brand-nav { margin-left: 18px; }
+.brand-nav a, .brand-nav span { padding: 7px 9px; }
+.header-divider { margin-left: 12px; }
+.header-current { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.header-current > span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.header-actions { flex-shrink: 0; }
+
+/* The workflow rail is a navigation band, not a second hero. */
+.portal-journey {
+  position: relative;
+  z-index: 18;
+  display: grid;
+  grid-template-columns: 188px minmax(0, 1fr) 62px;
+  gap: 18px;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 max(20px, calc((100vw - 1480px) / 2));
+  background: rgba(255, 255, 255, .98);
+  border-bottom: 1px solid var(--v6-line);
+  box-shadow: none;
+}
+.portal-journey::before { height: 2px; opacity: .9; }
+.portal-journey-intro {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px 8px;
+  align-items: center;
+  min-width: 0;
+  padding-left: 10px;
+  border-left: 2px solid var(--v6-blue);
+}
+.portal-journey-intro span { grid-column: 1 / -1; color: var(--v6-blue); font-size: 8px; letter-spacing: .08em; }
+.portal-journey-intro strong { overflow: hidden; color: var(--v6-ink); font-size: 14px; text-overflow: ellipsis; white-space: nowrap; }
+.portal-journey-intro small { overflow: hidden; color: var(--v6-faint); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.portal-journey-steps {
+  height: 40px;
+  min-width: 0;
+  border: 1px solid var(--v6-line);
+  border-radius: 8px;
+  background: #f7fafc;
+}
+.portal-journey-steps button {
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 0 7px;
+  padding: 6px 11px;
+}
+.portal-journey-steps button.is-active { box-shadow: inset 0 -2px var(--v6-red); }
+.portal-journey-steps b { font-size: 9px; }
+.portal-journey-steps span { font-size: 10px; }
+.portal-journey-steps small { font-size: 8px; }
+.portal-assistant { justify-content: flex-end; }
+.portal-assistant-face {
+  width: 43px;
+  height: 43px;
+  margin-left: 0;
+  border-radius: 12px 12px 12px 4px;
+  box-shadow: 2px 2px 0 rgba(20, 119, 212, .13);
+}
+.service-mascot.is-compact { width: 55px; height: 58px; transform: translateY(3px); }
+.portal-assistant-card {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: max(20px, calc((100vw - 1480px) / 2));
+  z-index: 25;
+  width: 280px;
+  flex: initial;
+  box-shadow: 0 15px 34px rgba(35, 81, 112, .14);
+}
+
+/* The outer page owns the canvas. Workspace components own their panels. */
+.work-page {
+  width: min(1480px, calc(100% - 40px));
+  min-height: 0;
+  padding: 0 0 54px;
+}
+.demo-footer { height: 32px; }
+
+/* Time orchestration */
+.time-workspace-v2 {
+  padding: 0 18px 24px;
+  background: #edf3f7;
+  border: 0;
+  border-radius: 0;
+}
+.time-workspace-v2 .twv2-topbar {
+  height: 56px;
+  margin-inline: -18px;
+  padding-inline: 20px;
+  background: #fff;
+  border-top: 0;
+  border-bottom: 1px solid var(--v6-line);
+}
+.time-workspace-v2 .twv2-pagehead {
+  min-height: 122px;
+  margin: 15px 0 12px;
+  padding: 21px 24px 19px;
+  background: linear-gradient(105deg, #fff 0%, #fff 70%, #fdf1f3 100%);
+  border: 1px solid var(--v6-line);
+  border-radius: 14px;
+  box-shadow: var(--v6-shadow);
+}
+.time-workspace-v2 .twv2-pagehead::after {
+  right: 32px;
+  top: 15px;
+  width: 126px;
+  height: 126px;
+  border-color: rgba(230, 0, 18, .11);
+  box-shadow: 0 0 0 12px rgba(230, 0, 18, .025), 0 0 0 29px rgba(20, 119, 212, .025);
+}
+.time-workspace-v2 .twv2-pagehead h1 { font-size: clamp(29px, 3.1vw, 42px); }
+.time-workspace-v2 .twv2-pagehead p { font-size: 11px; }
+.time-workspace-v2 .twv2-metrics { gap: 0; margin-bottom: 12px; }
+.time-workspace-v2 .twv2-metric {
+  min-height: 74px;
+  padding: 12px 13px;
+  border-radius: 0;
+  border-right: 0;
+  box-shadow: none;
+}
+.time-workspace-v2 .twv2-metric:first-child { border-radius: 11px 0 0 11px; }
+.time-workspace-v2 .twv2-metric:last-child { border-right: 1px solid var(--v6-line); border-radius: 0 11px 11px 0; }
+.time-workspace-v2 .twv2-metric-icon { width: 26px; height: 26px; flex-basis: 26px; }
+.time-workspace-v2 .twv2-metric strong { font-size: 20px; }
+.time-workspace-v2 .twv2-grid { min-height: 600px; gap: 12px; }
+.time-workspace-v2 .twv2-panel { border-radius: 13px; box-shadow: 0 5px 14px rgba(35, 81, 112, .035); }
+.time-workspace-v2 .twv2-panel-head { min-height: 62px; padding: 13px 16px; }
+.time-workspace-v2 .twv2-order-row { min-height: 86px; }
+.time-workspace-v2 .twv2-case-top { min-height: 62px; padding: 14px 17px 12px; }
+.time-workspace-v2 .twv2-case-location { min-height: 37px; padding-inline: 17px; }
+.time-workspace-v2 .twv2-deadline { margin: 13px 17px 15px; padding: 12px; }
+.time-workspace-v2 .twv2-section-block { padding: 0 17px 15px; }
+.time-workspace-v2 .twv2-owner-card, .time-workspace-v2 .twv2-action-box { margin-right: 17px; margin-left: 17px; }
+.time-workspace-v2 .twv2-evidence-content { min-height: 414px; }
+
+/* Training. At a normal laptop width the rail stays vertical and the
+   conversation plus agent are visible together. */
+.training-workspace {
+  min-height: 0;
+  margin: 0;
+  background: #edf3f6;
+}
+.training-topbar {
+  height: 56px;
+  padding-inline: 16px;
+  border: 0;
+  border-bottom: 1px solid #d5e1e6;
+  box-shadow: none;
+}
+.training-layout { gap: 12px; padding-top: 12px; }
+.training-scenario-rail {
+  min-height: 610px;
+  padding: 16px 10px 11px;
+  background: #f8fbfc;
+  border: 1px solid #d6e2e7;
+  border-radius: 13px;
+  box-shadow: 0 5px 14px rgba(35, 81, 112, .035);
+}
+.training-rail-heading { padding-bottom: 14px; }
+.training-rail-heading h2 { font-size: 17px; }
+.training-scenario { padding: 10px 7px; }
+.training-session-heading {
+  min-height: 100px;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid #d6e2e7;
+  border-radius: 13px;
+}
+.training-session-heading h1 { font-size: 26px; }
+.training-session-grid { gap: 12px; margin-top: 12px; grid-template-columns: minmax(0, 1fr) 286px; }
+.training-conversation-panel, .training-agent-panel { border-color: #d6e2e7; border-radius: 13px; box-shadow: 0 5px 14px rgba(35, 81, 112, .035); }
+.training-briefing { min-height: 390px; padding: 18px; grid-template-columns: 176px minmax(0, 1fr); gap: 19px; }
+.training-customer-photo { min-height: 280px; }
+.training-briefing-copy h2 { font-size: 24px; }
+.training-conversation-head, .training-agent-heading { padding: 13px 16px 11px; }
+.training-customer-strip { margin: 11px 14px 0; padding: 9px; }
+
+/* Evidence review */
+.document-workspace-v2 { min-height: 0; background: #eef3f1; }
+.document-workspace-v2 .dwv2-topbar {
+  height: 56px;
+  padding-inline: 22px;
+  border-top: 0;
+  border-bottom: 1px solid #d6e1df;
+}
+.document-workspace-v2 .dwv2-main { width: min(1480px, calc(100% - 48px)); padding: 24px 0 20px; }
+.document-workspace-v2 .dwv2-titlebar { padding-bottom: 19px; }
+.document-workspace-v2 .dwv2-titlebar h1 { margin: 6px 0 6px; font-size: clamp(30px, 3.2vw, 43px); }
+.document-workspace-v2 .dwv2-sourcebar { margin-top: 14px; padding: 10px; box-shadow: none; border-radius: 11px; }
+.document-workspace-v2 .dwv2-metrics { margin-top: 12px; }
+.document-workspace-v2 .dwv2-workbench { margin-top: 12px; }
+
+/* Care duty desk */
+.wellbeing-workspace { min-height: 0; background: #eef3ef; }
+.wellbeing-workspace .ww-topbar {
+  height: 56px;
+  padding-inline: 20px;
+  background: #173b3a;
+  border-bottom: 1px solid rgba(228, 241, 232, .18);
+}
+.wellbeing-workspace .ww-brand strong { color: #f1f7f4; }
+.wellbeing-workspace .ww-brand small { color: #aac4bc; }
+.wellbeing-workspace .ww-topbar-context { color: #a9c3bb; }
+.wellbeing-workspace .ww-topbar-context strong { color: #f0f6f2; }
+.wellbeing-workspace .ww-topbar-actions { color: #b5ccc4; }
+.wellbeing-workspace .ww-frame { min-height: 0; }
+.wellbeing-workspace .ww-sidebar { padding: 20px 12px 18px; }
+.wellbeing-workspace .ww-main { padding: 24px 28px 40px; }
+.wellbeing-workspace .ww-page-head { margin-bottom: 17px; }
+.wellbeing-workspace .ww-page-head h1 { font-size: clamp(29px, 3vw, 41px); }
+.wellbeing-workspace .ww-overview-strip { min-height: 78px; margin-bottom: 17px; box-shadow: none; }
+.wellbeing-workspace .ww-overview-intro, .wellbeing-workspace .ww-overview-stat { padding: 13px 15px; }
+.wellbeing-workspace .ww-overview-stat strong { font-size: 23px; }
+.wellbeing-workspace .ww-grid { gap: 16px; }
+.wellbeing-workspace .ww-card { border-radius: 12px; box-shadow: 0 5px 14px rgba(46, 68, 61, .035); }
+.wellbeing-workspace .ww-card-head { padding: 16px 18px 12px; }
+
+@media (min-width: 981px) {
+  .training-layout { grid-template-columns: 218px minmax(0, 1fr); }
+  .training-scenario-rail { flex-direction: column; align-items: stretch; }
+  .training-rail-heading { width: auto; border-right: 0; border-bottom: 1px solid var(--tw-line); }
+  .training-scenario-list { display: block; padding-top: 11px; }
+  .training-rail-note { display: block; }
+}
+
+@media (min-width: 1000px) {
+  .time-workspace-v2 .twv2-grid { grid-template-columns: minmax(260px, .84fr) minmax(400px, 1.34fr) minmax(220px, .7fr); }
+  .time-workspace-v2 .twv2-evidence-panel { grid-column: auto; min-height: 0; }
+  .time-workspace-v2 .twv2-evidence-list, .time-workspace-v2 .twv2-audit-list, .time-workspace-v2 .twv2-rule-list { display: block; }
+  .time-workspace-v2 .twv2-evidence-item, .time-workspace-v2 .twv2-rule-card { margin-bottom: 0; }
+}
+
+@media (max-width: 980px) {
+  .portal-journey { grid-template-columns: 170px minmax(0, 1fr) 56px; gap: 10px; }
+  .portal-journey-steps button { padding-inline: 8px; }
+  .portal-journey-steps small { display: none; }
+  .wellbeing-workspace .ww-sidebar { padding: 12px 18px; }
+  .wellbeing-workspace .ww-main { padding: 22px 20px 36px; }
+}
+
+@media (max-width: 720px) {
+  .studio-header { height: 58px; padding-inline: 14px; }
+  .brand-nav, .header-divider, .header-current, .header-aide { display: none; }
+  .portal-journey { grid-template-columns: minmax(0, 1fr) 50px; min-height: 52px; padding-inline: 14px; }
+  .portal-journey-intro { display: none; }
+  .portal-journey-steps { grid-column: 1; }
+  .portal-assistant { grid-column: 2; }
+  .portal-assistant-card { right: 14px; width: min(280px, calc(100vw - 28px)); }
+  .work-page { width: calc(100% - 24px); }
+  .time-workspace-v2 { padding-inline: 12px; }
+  .time-workspace-v2 .twv2-topbar { margin-inline: -12px; padding-inline: 12px; }
+  .time-workspace-v2 .twv2-metrics { grid-template-columns: repeat(2, 1fr); gap: 1px; }
+  .time-workspace-v2 .twv2-metric, .time-workspace-v2 .twv2-metric:first-child, .time-workspace-v2 .twv2-metric:last-child { border-radius: 0; }
+  .time-workspace-v2 .twv2-metric:last-child { grid-column: 1 / -1; }
+  .document-workspace-v2 .dwv2-main { width: calc(100% - 24px); padding-top: 20px; }
+  .wellbeing-workspace .ww-main { padding: 20px 14px 32px; }
+}
